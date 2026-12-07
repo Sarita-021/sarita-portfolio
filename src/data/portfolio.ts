@@ -57,14 +57,14 @@ export const projects: Project[] = [
     slug: 'book-raze', name: 'Book Raze — e-Book Store', category: 'FULL-STACK DEVELOPMENT',
     summary: 'A full-stack bookstore experience for discovering, searching and managing books.',
     description: 'An e-commerce-style bookstore built with a React and Node.js stack, with account functionality and book discovery features.',
-    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Redux'], icon: BookOpen,
+    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Redux'], icon: BookOpen, className: 'project-teal',
     github: 'https://github.com/Sarita-021/e-Book-Store', highlights: ['User registration and authentication flows', 'Book search and genre filtering', 'Cart and book management functionality', 'MongoDB-backed application data']
   },
   {
     slug: 'schedula', name: 'Schedula', category: 'INTERNSHIP · FULL STACK',
     summary: 'A full-stack appointment booking application built during my internship at PearlThoughts.',
     description: 'A MERN application with a multi-step appointment booking flow, frontend validation and backend data checks.',
-    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'React Hook Form'], icon: ShoppingBag,
+    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'React Hook Form'], icon: ShoppingBag, className: 'project-yellow',
     highlights: ['Implemented a three-step appointment booking flow', 'Integrated REST APIs and real-time form validation', 'Resume-reported outcomes: 30% fewer UI/API issues and 25% improved form completion']
   },
 ]
